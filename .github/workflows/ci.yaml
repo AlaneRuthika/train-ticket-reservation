@@ -1,7 +1,7 @@
 name: ci pipeline to build java code 
 on:
    push:
-     branches: master
+     branches: dev
 jobs:
   build:
      runs-on: ubuntu-latest
