@@ -1,4 +1,4 @@
-name: ci pipeline to build java code 
+name: ci pipeline to build java code in dev branch
 on:
    push:
      branches: dev
