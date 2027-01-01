@@ -1,7 +1,7 @@
 name: Ci pipeline to deploy to tomcat 
 on:
   push:
-    branches: master
+    branches: dev
 jobs:
    build-deploy:
      runs-on: ubuntu-latest
